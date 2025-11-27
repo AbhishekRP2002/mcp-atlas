@@ -1,0 +1,19 @@
+[project]
+name = "mcp-atlas"
+version = "0.1.0"
+description = "A Python library for indexing, organizing, and discovering tools across multiple MCP servers."
+authors = [
+    {name = "Abhishek Ranjan", email = "aviranjan444@gmail.com"},
+]
+dependencies = []
+requires-python = ">=3.11"
+readme = "README.md"
+license = {text = "MIT"}
+
+[build-system]
+requires = ["pdm-backend"]
+build-backend = "pdm.backend"
+
+
+[tool.pdm]
+distribution = true
